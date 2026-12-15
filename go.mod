@@ -2,6 +2,8 @@ module github.com/synadia-io/connect
 
 go 1.25.0
 
+toolchain go1.27.5
+
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
 	github.com/choria-io/fisk v0.7.1
